@@ -1,0 +1,37 @@
+# Gradle / build
+.gradle/
+build/
+**/build/
+local.properties
+.kotlin/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+out/
+
+# Android
+*.apk
+*.aab
+captures/
+.externalNativeBuild/
+.cxx/
+android/libs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Never commit game data (user-owned; loaded at runtime only)
+/hoi4/
+/gamedata/
+/data/
+*.dds
+*.bmp
+*.mod
+.cwcache/
+.shots/
+cwmobile_save.json
+cwmobile_autosave.json
+/saves/
